@@ -154,26 +154,46 @@ The C++ Programming Language,978-0-13-110362-7
 - ⌨️ Console-based user interface for straightforward interaction
 - 🧩 Modular function design for easy maintenance and extension
 
-## 🌐 React Frontend (New!)
+## 🌐 React Frontend (Complete!)
 
-A modern web-based UI built with React + Tailwind CSS (zero setup, CDN). Mirrors all C++ features.
+**Zero-setup SPA** (React 18 + Tailwind CDN). Full parity with C++: login, 5 tabs (Books/Readers/Borrow/Return/Search/ISBN), file upload/download (CSV sync), stateful borrow/return, localStorage persistence.
 
-### 🚀 Frontend Setup & Usage
-1. Open `frontend/index.html` in any browser.
-2. **Login**: `admin` / `password`
-3. **Upload**: Drag books.txt, readers.txt, temp_books.txt to load data.
-4. Manage: Add books/readers, borrow/return (select user/book), search lot.
-5. **Download**: Updated files ready for C++ or backup.
+### 🚀 Quick Start
+```bash
+start frontend/index.html
+# Or drag to browser
+```
 
-**Demo**: `start frontend/index.html`
+**Login**: `admin` / `password`
 
-### Features
-- 📱 Responsive dashboard/tabs
-- 📁 File upload/download integration
-- 🔄 Real-time borrow/return (state + CSV export)
-- 🎨 Modern UI (Tailwind)
+### ✨ Features
+| Tab | C++ Menu | Actions |
+|-----|----------|---------|
+| 📚 **Books** | 1,2 | Add/Display books, upload books.txt, download |
+| 👥 **Readers** | 6 | Register (auto UserID: first0001++), list, upload readers.txt |
+| 🔄 **Borrow** | 4,5 | Select user/book → Borrow (temp_books → user.txt), Return reverse |
+| 🔍 **Search** | 7 | Filter current lot (temp_books.txt) |
+| 📖 **ISBN** | 3 | Exact lookup (books/temp_books), availability |
 
-Compatible with C++ data files!
+**Pro Tips**:
+- **Upload** data files to load C++ state
+- **Export All** button: Downloads all (books.txt, temp_books.txt, readers.txt, selected user*.txt)
+- **Persistence**: localStorage auto-saves session
+- **Polish**: Loading/errors, responsive tables, hover actions
+
+**CSV Roundtrip**: 100% compatible - Download → Use in C++/main.exe → Re-upload.
+
+### 📱 Responsive & Modern
+- Tailwind UI: Tables, forms, sidebar, gradients
+- Errors/toasts, loading states
+- Mobile-friendly
+
+**No build/Node needed** - Pure browser!
+
+## 🎉 Success Metrics
+- Mirrors all 8 C++ menu options
+- Seamless file integration
+- Ready for production/demo
 
 ## 🚀 Future Enhancements
 
